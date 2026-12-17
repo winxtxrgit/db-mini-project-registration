@@ -166,4 +166,4 @@ def bad_request(e):
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5050)
+    app.run(port=5050)   # ปิด debug ไว้ ตอนพัฒนาเปิดด้วย FLASK_DEBUG=1

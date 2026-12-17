@@ -31,7 +31,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r web/requirements.txt
 
-      # ไม่รัน run.sql ทั้งชุด เพราะ demo.sql ตั้งใจให้ขึ้น error 14 ครั้ง (sqlite3 จะจบด้วย exit 1 เสมอ)
+      # ไม่รัน run.sql ทั้งชุด เพราะ demo.sql ตั้งใจให้ขึ้น error 16 ครั้ง (sqlite3 จะจบด้วย exit 1 เสมอ)
       # กฎใน demo.sql ตรวจแล้วใน tests/test_triggers.py
       - name: Verify schema, seed and reports
         run: |

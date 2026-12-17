@@ -32,9 +32,9 @@
 - ชุดทดสอบผ่านครบ: `web/` 50 ข้อ และ `tests/` 39 ข้อ (CI รันให้ทุก PR)
 
 **เอกสารและไฟล์ส่งงาน**
-- ER diagram 21 ตาราง (`Diagrams/registration-er.drawio`, `.png`) ตรวจคอลัมน์ PK/FK/UQ ครบแล้ว แต่ยังไม่มี `scheduling_priority`
+- ER diagram 22 ตาราง (`Diagrams/registration-er.drawio`, `.png`) ตรวจคอลัมน์ PK/FK/UQ และเส้นความสัมพันธ์เทียบกับ `schema.sql` ครบแล้ว
 - `README.md`, `docs/PLAN.md`, `proposal_form.md`
-- `registration.db`, `csv/` (21 ไฟล์), `registration_tables.xlsx` (ตารางละ 1 ชีต) · CSV และ Excel ยังไม่มี `scheduling_priority`
+- `registration.db`, `csv/` (22 ไฟล์), `registration_tables.xlsx` (ตารางละ 1 ชีต)
 
 ## 2. GitHub
 
@@ -59,7 +59,7 @@ python -m unittest discover -s web -v      # ชุดทดสอบหน้�
 1. ~~ออกแบบ UX/UI ใหม่~~ **เสร็จแล้ว (23 พ.ย. 2569)** ดูหัวข้อ "หน้าตาและการออกแบบ" ใน README
    - ใส่ตราสถาบัน และปรับให้ใกล้ reg เดิม: วันที่ไทย พ.ศ., หน่วยกิต ท-ป-ศ + อาจารย์, หน้ารายละเอียดวิชา, กรองตามวัน/เวลา, ช่วงเพิ่ม/ลดวิชา
 2. ~~การล็อกวิชาส่วนกลาง~~ **เสร็จแล้ว (#29–#31)**
-3. เอกสาร: พจนานุกรมข้อมูล (#24), รายงานรูปเล่ม (#25) และเพิ่ม `scheduling_priority` ใน ER diagram, `csv/`, Excel
+3. เอกสาร: พจนานุกรมข้อมูล (#24), รายงานรูปเล่ม (#25)
 4. ยังอยู่นอกขอบเขต (ดู `docs/PLAN.md` ข้อ 7):
    - เวลาว่างของอาจารย์ (R10, D20)
    - หน้าสำหรับอาจารย์ทั่วไป

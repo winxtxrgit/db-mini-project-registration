@@ -64,7 +64,7 @@ trigger ต้องรู้ว่าใครทำรายการ เช�
 
 ## ER Diagram
 
-ฉบับเต็ม 21 ตาราง: [Diagrams/registration-er.drawio](Diagrams/registration-er.drawio) (เปิดด้วย draw.io) และภาพ [Diagrams/registration-er.png](Diagrams/registration-er.png) ด้านล่างเป็นฉบับย่อ (ไฟล์ฉบับเต็มยังไม่มี `scheduling_priority` ซึ่งเป็นตารางที่ 22)
+ฉบับเต็ม 22 ตาราง: [Diagrams/registration-er.drawio](Diagrams/registration-er.drawio) (เปิดด้วย draw.io) และภาพ [Diagrams/registration-er.png](Diagrams/registration-er.png) ด้านล่างเป็นฉบับย่อ
 
 ```mermaid
 erDiagram
@@ -218,8 +218,8 @@ python -m unittest discover -s web -v     # ทดสอบหน้าเว็
 | `demo.sql` | ตัวอย่างสาธิต D1–D19, D21, D22 |
 | `run.sql` | รันทั้งชุด |
 | `registration.db` | ฐานข้อมูลสำเร็จรูป (schema + seed ยังไม่รัน demo) เปิดด้วย DB Browser for SQLite หรือ `sqlite3 registration.db` |
-| `registration_tables.xlsx` | ข้อมูลตั้งต้นทั้ง 21 ตาราง ชีตละตาราง พร้อมชีตสารบัญ |
-| `csv/` | ข้อมูลตั้งต้นทั้ง 21 ตาราง ไฟล์ละตาราง (UTF-8 BOM เปิดใน Excel แล้วภาษาไทยไม่เพี้ยน) |
+| `registration_tables.xlsx` | ข้อมูลตั้งต้นทั้ง 22 ตาราง ชีตละตาราง พร้อมชีตสารบัญ |
+| `csv/` | ข้อมูลตั้งต้นทั้ง 22 ตาราง ไฟล์ละตาราง (UTF-8 BOM เปิดใน Excel แล้วภาษาไทยไม่เพี้ยน) |
 | `web/` | หน้าเว็บ Flask: `app.py` (login, CSRF), `core.py` (ฐานข้อมูล ผู้ทำรายการ ตารางเรียนรายสัปดาห์), `views_student.py`, `views_admin.py`, `views_scheduler.py`, `reports.py` (SQL), `templates/` (`_ui.html` macro กลาง, `_icons.html` ไอคอน Lucide), `static/` (CSS/JS), `test_app.py` |
 | `docs/screenshots/` | ภาพหน้าจอใน README |
 | `docs/PLAN.md` | แผนออกแบบระบบ 3 บทบาท |
@@ -227,7 +227,7 @@ python -m unittest discover -s web -v     # ทดสอบหน้าเว็
 | `docs/QA_CHECKLIST.md` | เช็กลิสต์ทดสอบมือ 3 บทบาท |
 | `docs/SUMMARY.md` | สรุปงานล่าสุดและงานที่เหลือ |
 | `proposal_form.md` | คำตอบสำหรับฟอร์มเสนอหัวข้อ ข้อ 3–6 |
-| `Diagrams/` | ER diagram 21 ตาราง: `registration-er.drawio` (แก้ไขด้วย draw.io) และภาพ `registration-er.png` |
+| `Diagrams/` | ER diagram 22 ตาราง: `registration-er.drawio` (แก้ไขด้วย draw.io) และภาพ `registration-er.png` |
 | `archive/v2/` | ร่างส่วนขยายฝ่ายจัดตารางรุ่นก่อน (การล็อกวิชาส่วนกลางทำใหม่ใน `schema.sql` แล้ว เหลือเวลาว่างอาจารย์ที่ยังไม่ได้ทำ) เก็บไว้อ้างอิง |
 
 ## ที่มาของข้อมูล
